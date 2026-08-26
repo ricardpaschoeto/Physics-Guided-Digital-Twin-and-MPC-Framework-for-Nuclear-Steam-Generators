@@ -1,0 +1,62 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+
+# Visualization
+matplotlib>=3.9
+seaborn>=0.13
+plotly>=5.24
+
+# Machine Learning
+scikit-learn>=1.5
+
+# System Identification
+pysindy>=1.7.5
+
+# Control
+control>=0.10
+casadi>=3.6
+do-mpc>=4.6
+
+# Estimation
+filterpy>=1.4
+
+# Signal Processing
+tsfresh>=0.21
+
+# Time Series
+statsmodels>=0.14
+
+# Data Quality
+ruptures>=1.1
+
+# Optimization
+optuna>=4.0
+
+# Deep Learning
+torch>=2.4
+
+# Configuration
+pyyaml>=6.0
+
+# Dashboards
+streamlit>=1.38
+
+# Logging
+loguru>=0.7
+
+# Notebooks
+jupyterlab>=4.3
+ipykernel>=6.29
+
+# Testing
+pytest>=8.3
+
+# Documentation
+mkdocs>=1.6
+mkdocs-material>=9.5
+
+# Utilities
+tqdm>=4.66
+joblib>=1.4
