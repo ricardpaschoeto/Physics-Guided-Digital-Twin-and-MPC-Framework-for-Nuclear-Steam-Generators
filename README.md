@@ -274,9 +274,9 @@ Example output:
 
 dL/dt =
 
-0.82 F\_w
+0.82 F_w
 
-\-0.47 F\_s
+-0.47 F_s
 
 +0.03 P
 
