@@ -371,11 +371,11 @@ Measurements
       │
       ▼
 
-&#x20;Digital Twin
+Digital Twin
 
       │
       ▼
-&#x20;Predicted States
+Predicted States
 
       │
       ▼
