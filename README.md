@@ -1,4 +1,4 @@
-\# SteamGen-AI
+# SteamGen-AI
 
 
 
@@ -6,11 +6,11 @@
 
 
 
-\---
+---
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -22,23 +22,23 @@ The project combines:
 
 
 
-\- Data-Driven System Identification
+- Data-Driven System Identification
 
-\- Digital Twin Technology
+- Digital Twin Technology
 
-\- Sparse Identification of Nonlinear Dynamics (PySINDy)
+- Sparse Identification of Nonlinear Dynamics (PySINDy)
 
-\- Model Predictive Control (MPC)
+- Model Predictive Control (MPC)
 
-\- Adaptive MPC
+- Adaptive MPC
 
-\- Kalman Filtering
+- Kalman Filtering
 
-\- Fault Detection \& Diagnostics
+- Fault Detection \& Diagnostics
 
-\- Industrial Data Analytics
+- Industrial Data Analytics
 
-\- Physics-Guided Modeling
+- Physics-Guided Modeling
 
 
 
@@ -46,11 +46,11 @@ The primary goal is to create a reusable research-grade framework capable of lea
 
 
 
-\---
+---
 
 
 
-\# Motivation
+# Motivation
 
 
 
@@ -62,21 +62,21 @@ Key challenges include:
 
 
 
-\- Strong nonlinear behavior
+- Strong nonlinear behavior
 
-\- Shrink-Swell phenomenon
+- Shrink-Swell phenomenon
 
-\- Non-minimum phase dynamics
+- Non-minimum phase dynamics
 
-\- Mechanical oscillations
+- Mechanical oscillations
 
-\- Parameter variation with operating power
+- Parameter variation with operating power
 
-\- Measurement uncertainty
+- Measurement uncertainty
 
-\- Actuator constraints
+- Actuator constraints
 
-\- Feedwater flow limitations
+- Feedwater flow limitations
 
 
 
@@ -84,15 +84,15 @@ Traditional approaches rely on:
 
 
 
-\- PID
+- PID
 
-\- Gain Scheduling
+- Gain Scheduling
 
-\- IMC
+- IMC
 
-\- LQG
+- LQG
 
-\- MPC
+- MPC
 
 
 
@@ -100,11 +100,11 @@ This project extends those classical methods using modern system identification 
 
 
 
-\---
+---
 
 
 
-\# Vision
+# Vision
 
 
 
@@ -112,29 +112,29 @@ SteamGen-AI aims to become a platform where researchers and engineers can:
 
 
 
-\- Build Digital Twins from real plant data
+- Build Digital Twins from real plant data
 
-\- Discover governing equations using Sparse Identification
+- Discover governing equations using Sparse Identification
 
-\- Compare SINDy, Koopman, and N4SID models
+- Compare SINDy, Koopman, and N4SID models
 
-\- Design advanced MPC and Adaptive MPC controllers
+- Design advanced MPC and Adaptive MPC controllers
 
-\- Develop state estimators
+- Develop state estimators
 
-\- Evaluate fault scenarios
+- Evaluate fault scenarios
 
-\- Benchmark identification and control strategies
+- Benchmark identification and control strategies
 
-\- Publish reproducible research
-
-
-
-\---
+- Publish reproducible research
 
 
 
-\# Architecture
+---
+
+
+
+# Architecture
 
 
 
@@ -182,15 +182,15 @@ Steam Generator
 
 
 
-\---
+---
 
 
 
-\# Main Features
+# Main Features
 
 
 
-\## Data Quality Layer
+## Data Quality Layer
 
 
 
@@ -202,41 +202,41 @@ SteamGen-AI includes:
 
 
 
-\- Missing value handling
+- Missing value handling
 
-\- Outlier detection
+- Outlier detection
 
-\- Signal reconstruction
+- Signal reconstruction
 
-\- Instrument saturation detection
+- Instrument saturation detection
 
-\- Hampel filtering
+- Hampel filtering
 
-\- Savitzky-Golay filtering
+- Savitzky-Golay filtering
 
-\- Sensor validation
-
-
-
-\### Objectives
+- Sensor validation
 
 
 
-\- Improve signal quality
-
-\- Preserve process dynamics
-
-\- Enable reliable derivative estimation
-
-\- Increase system identification accuracy
+### Objectives
 
 
 
-\---
+- Improve signal quality
+
+- Preserve process dynamics
+
+- Enable reliable derivative estimation
+
+- Increase system identification accuracy
 
 
 
-\## System Identification
+---
+
+
+
+## System Identification
 
 
 
@@ -244,7 +244,7 @@ The framework supports multiple identification techniques.
 
 
 
-\### SINDy
+### SINDy
 
 
 
@@ -256,13 +256,13 @@ Capabilities:
 
 
 
-\- Automatic discovery of dynamic equations
+- Automatic discovery of dynamic equations
 
-\- Interpretable models
+- Interpretable models
 
-\- Sparse representations
+- Sparse representations
 
-\- Physics-guided feature selection
+- Physics-guided feature selection
 
 
 
@@ -284,11 +284,11 @@ dL/dt =
 
 
 
-\---
+---
 
 
 
-\### Koopman Operator Models
+### Koopman Operator Models
 
 
 
@@ -296,19 +296,19 @@ Suitable for:
 
 
 
-\- Nonlinear systems
+- Nonlinear systems
 
-\- Dynamic mode decomposition
+- Dynamic mode decomposition
 
-\- Linear embeddings
-
-
-
-\---
+- Linear embeddings
 
 
 
-\### N4SID
+---
+
+
+
+### N4SID
 
 
 
@@ -320,19 +320,19 @@ Suitable for:
 
 
 
-\- State-space discovery
+- State-space discovery
 
-\- Control-oriented models
+- Control-oriented models
 
-\- Industrial process identification
-
-
-
-\---
+- Industrial process identification
 
 
 
-\# Digital Twin
+---
+
+
+
+# Digital Twin
 
 
 
@@ -344,15 +344,15 @@ Responsibilities:
 
 
 
-\- State estimation
+- State estimation
 
-\- Prediction
+- Prediction
 
-\- Monitoring
+- Monitoring
 
-\- Scenario analysis
+- Scenario analysis
 
-\- Controller validation
+- Controller validation
 
 
 
@@ -388,11 +388,11 @@ Measurements
 
 
 
-\---
+---
 
 
 
-\# State Estimation
+# State Estimation
 
 
 
@@ -400,13 +400,13 @@ Industrial measurements contain:
 
 
 
-\- Noise
+- Noise
 
-\- Delays
+- Delays
 
-\- Missing values
+- Missing values
 
-\- Sensor uncertainty
+- Sensor uncertainty
 
 
 
@@ -414,7 +414,7 @@ SteamGen-AI supports:
 
 
 
-\## Kalman Filter
+## Kalman Filter
 
 
 
@@ -430,11 +430,11 @@ KalmanEstimator
 
 
 
-\---
+---
 
 
 
-\## Extended Kalman Filter
+## Extended Kalman Filter
 
 
 
@@ -450,11 +450,11 @@ ExtendedKalmanEstimator
 
 
 
-\---
+---
 
 
 
-\## Unscented Kalman Filter
+## Unscented Kalman Filter
 
 
 
@@ -470,15 +470,15 @@ UnscentedKalmanEstimator
 
 
 
-\---
+---
 
 
 
-\# Predictive Control
+# Predictive Control
 
 
 
-\## PID
+## PID
 
 
 
@@ -494,11 +494,11 @@ PIDController
 
 
 
-\---
+---
 
 
 
-\## LQR
+## LQR
 
 
 
@@ -514,11 +514,11 @@ LQRController
 
 
 
-\---
+---
 
 
 
-\## Model Predictive Control
+## Model Predictive Control
 
 
 
@@ -530,13 +530,13 @@ Features:
 
 
 
-\- Input constraints
+- Input constraints
 
-\- Output constraints
+- Output constraints
 
-\- Move suppression
+- Move suppression
 
-\- Soft and hard limits
+- Soft and hard limits
 
 
 
@@ -548,11 +548,11 @@ MPCController
 
 
 
-\---
+---
 
 
 
-\## Adaptive MPC
+## Adaptive MPC
 
 
 
@@ -596,11 +596,11 @@ AdaptiveMPCController
 
 
 
-\---
+---
 
 
 
-\# Shrink-Swell Modeling
+# Shrink-Swell Modeling
 
 
 
@@ -656,23 +656,23 @@ Possible approaches include:
 
 
 
-\- SINDy-based discovery
+- SINDy-based discovery
 
-\- Pressure-state inclusion
+- Pressure-state inclusion
 
-\- Delay embedding
+- Delay embedding
 
-\- Physics-informed constraints
+- Physics-informed constraints
 
-\- Latent state estimation
-
-
-
-\---
+- Latent state estimation
 
 
 
-\# Fault Diagnostics
+---
+
+
+
+# Fault Diagnostics
 
 
 
@@ -680,11 +680,11 @@ The framework supports fault simulation and detection.
 
 
 
-\## Fault Types
+## Fault Types
 
 
 
-\### Feedwater Pump Failure
+### Feedwater Pump Failure
 
 
 
@@ -696,11 +696,11 @@ FeedwaterFault
 
 
 
-\---
+---
 
 
 
-\### Sensor Bias
+### Sensor Bias
 
 
 
@@ -712,11 +712,11 @@ SensorFault
 
 
 
-\---
+---
 
 
 
-\### Steam Leak
+### Steam Leak
 
 
 
@@ -728,11 +728,11 @@ SteamLeakFault
 
 
 
-\---
+---
 
 
 
-\### Valve Stuck
+### Valve Stuck
 
 
 
@@ -744,11 +744,11 @@ ValveFault
 
 
 
-\---
+---
 
 
 
-\# Forecasting
+# Forecasting
 
 
 
@@ -756,7 +756,7 @@ SteamGen-AI can generate forecasts for:
 
 
 
-\## Water Level
+## Water Level
 
 
 
@@ -768,11 +768,11 @@ LevelForecaster
 
 
 
-\---
+---
 
 
 
-\## Pressure
+## Pressure
 
 
 
@@ -784,19 +784,19 @@ PressureForecaster
 
 
 
-\---
+---
 
 
 
-\# Experimental Notebooks
+# Experimental Notebooks
 
 
 
-\## EDA
+## EDA
 
 
 
-\### 01\_sensor\_quality.ipynb
+### 01\_sensor\_quality.ipynb
 
 
 
@@ -804,11 +804,11 @@ Sensor validation and data quality assessment.
 
 
 
-\---
+---
 
 
 
-\### 02\_operating\_regimes.ipynb
+### 02\_operating\_regimes.ipynb
 
 
 
@@ -816,11 +816,11 @@ Identification of operating modes.
 
 
 
-\---
+---
 
 
 
-\### 03\_correlation\_analysis.ipynb
+### 03\_correlation\_analysis.ipynb
 
 
 
@@ -828,11 +828,11 @@ Correlation and causal analysis.
 
 
 
-\---
+---
 
 
 
-\### 04\_delay\_analysis.ipynb
+### 04\_delay\_analysis.ipynb
 
 
 
@@ -840,11 +840,11 @@ Dead-time estimation.
 
 
 
-\---
+---
 
 
 
-\### 05\_phase\_space\_analysis.ipynb
+### 05\_phase\_space\_analysis.ipynb
 
 
 
@@ -852,11 +852,11 @@ Dynamic phase portrait analysis.
 
 
 
-\---
+---
 
 
 
-\### 06\_sindy\_feature\_selection.ipynb
+### 06\_sindy\_feature\_selection.ipynb
 
 
 
@@ -864,11 +864,11 @@ Feature library evaluation for SINDy.
 
 
 
-\---
+---
 
 
 
-\### 07\_digital\_twin\_validation.ipynb
+### 07\_digital\_twin\_validation.ipynb
 
 
 
@@ -876,11 +876,11 @@ Digital Twin performance validation.
 
 
 
-\---
+---
 
 
 
-\# Validation Strategy
+# Validation Strategy
 
 
 
@@ -892,7 +892,7 @@ Validation levels include:
 
 
 
-\## Historical Replay
+## Historical Replay
 
 
 
@@ -916,21 +916,21 @@ Metrics:
 
 
 
-\- RMSE
+- RMSE
 
-\- MAE
+- MAE
 
-\- R²
+- R²
 
-\- NRMSE
-
-
-
-\---
+- NRMSE
 
 
 
-\## Multi-Step Prediction
+---
+
+
+
+## Multi-Step Prediction
 
 
 
@@ -938,21 +938,21 @@ Prediction horizons:
 
 
 
-\- 1 minute
+- 1 minute
 
-\- 5 minutes
+- 5 minutes
 
-\- 15 minutes
+- 15 minutes
 
-\- 60 minutes
-
-
-
-\---
+- 60 minutes
 
 
 
-\## Controller Validation
+---
+
+
+
+## Controller Validation
 
 
 
@@ -976,11 +976,11 @@ Adaptive MPC
 
 
 
-\---
+---
 
 
 
-\# Benchmark Framework
+# Benchmark Framework
 
 
 
@@ -1016,27 +1016,27 @@ Metrics:
 
 
 
-\- RMSE
+- RMSE
 
-\- MAE
+- MAE
 
-\- IAE
+- IAE
 
-\- ISE
+- ISE
 
-\- Overshoot
+- Overshoot
 
-\- Settling Time
+- Settling Time
 
-\- Constraint Violations
-
-
-
-\---
+- Constraint Violations
 
 
 
-\# Project Structure
+---
+
+
+
+# Project Structure
 
 
 
@@ -1104,11 +1104,11 @@ steamgen-ai
 
 
 
-\---
+---
 
 
 
-\# Design Principles
+# Design Principles
 
 
 
@@ -1116,59 +1116,59 @@ The project follows:
 
 
 
-\- Domain Driven Design (DDD)
+- Domain Driven Design (DDD)
 
-\- SOLID Principles
+- SOLID Principles
 
-\- Clean Architecture
+- Clean Architecture
 
-\- Strategy Pattern
+- Strategy Pattern
 
-\- Factory Pattern
+- Factory Pattern
 
-\- Repository Pattern
+- Repository Pattern
 
-\- Dependency Injection
+- Dependency Injection
 
-\- Interface Segregation
-
-
-
-\---
+- Interface Segregation
 
 
 
-\# Long-Term Roadmap
+---
 
 
 
-\## Phase 1
+# Long-Term Roadmap
 
 
 
-\- Data Processing
-
-\- SINDy Integration
-
-\- Basic MPC
+## Phase 1
 
 
 
-\---
+- Data Processing
+
+- SINDy Integration
+
+- Basic MPC
 
 
 
-\## Phase 2
+---
 
 
 
-\- Digital Twin
-
-\- Kalman State Estimation
+## Phase 2
 
 
 
-\---
+- Digital Twin
+
+- Kalman State Estimation
+
+
+
+---
 
 
 
@@ -1176,59 +1176,59 @@ The project follows:
 
 
 
-\- Adaptive MPC
+- Adaptive MPC
 
-\- Online Re-Identification
-
-
-
-\---
+- Online Re-Identification
 
 
 
-\## Phase 4
+---
 
 
 
-\- Fault Detection
-
-\- Predictive Maintenance
+## Phase 4
 
 
 
-\---
+- Fault Detection
+
+- Predictive Maintenance
 
 
 
-\## Phase 5
+---
 
 
 
-\- Koopman Models
-
-\- PINNs
-
-\- Neural ODEs
+## Phase 5
 
 
 
-\---
+- Koopman Models
+
+- PINNs
+
+- Neural ODEs
 
 
 
-\## Phase 6
+---
 
 
 
-\- Full Self-Updating Digital Twin
+## Phase 6
 
 
 
-\---
+- Full Self-Updating Digital Twin
 
 
 
-\# Research Topics
+---
+
+
+
+# Research Topics
 
 
 
@@ -1236,25 +1236,25 @@ Potential publications:
 
 
 
-\- Data-Driven Modeling of Nuclear Steam Generators Using SINDy
+- Data-Driven Modeling of Nuclear Steam Generators Using SINDy
 
-\- Adaptive MPC Based on Online Sparse Identification
+- Adaptive MPC Based on Online Sparse Identification
 
-\- Digital Twins for Nuclear Steam Generator Monitoring
+- Digital Twins for Nuclear Steam Generator Monitoring
 
-\- Benchmarking SINDy, Koopman and N4SID for Industrial Dynamics
+- Benchmarking SINDy, Koopman and N4SID for Industrial Dynamics
 
-\- Kalman-Aided Sparse System Identification
+- Kalman-Aided Sparse System Identification
 
-\- Physics-Informed Sparse Discovery of Steam Generator Dynamics
-
-
-
-\---
+- Physics-Informed Sparse Discovery of Steam Generator Dynamics
 
 
 
-\# Disclaimer
+---
+
+
+
+# Disclaimer
 
 
 
@@ -1266,11 +1266,11 @@ It is not intended for deployment in safety-critical Nuclear I\&C systems withou
 
 
 
-\---
+---
 
 
 
-\# Author
+# Author
 
 
 
