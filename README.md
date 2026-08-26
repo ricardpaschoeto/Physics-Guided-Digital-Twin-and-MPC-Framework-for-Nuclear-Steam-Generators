@@ -142,39 +142,39 @@ SteamGen-AI aims to become a platform where researchers and engineers can:
 
 Raw Data
 
-&#x20;   ↓
+   ↓
 
 Data Quality Layer
 
-&#x20;   ↓
+   ↓
 
 System Identification
 
 (SINDy / Koopman / N4SID)
 
-&#x20;   ↓
+   ↓
 
 State-Space Model
 
-&#x20;   ↓
+   ↓
 
 Digital Twin
 
-&#x20;   ↓
+  ↓
 
 State Estimator
 
 (Kalman / EKF / UKF)
 
-&#x20;   ↓
+   ↓
 
 Predictor
 
-&#x20;   ↓
+   ↓
 
 MPC / Adaptive MPC
 
-&#x20;   ↓
+   ↓
 
 Steam Generator
 
