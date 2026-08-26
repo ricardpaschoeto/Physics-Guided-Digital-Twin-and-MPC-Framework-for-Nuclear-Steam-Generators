@@ -1170,7 +1170,7 @@ The project follows:
 
 
 
-\## Phase 3
+## Phase 3
 
 
 
