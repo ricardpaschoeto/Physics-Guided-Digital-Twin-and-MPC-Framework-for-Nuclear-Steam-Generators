@@ -364,25 +364,23 @@ Capabilities:
 
 Real Plant
 
-&#x20;      │
-
+      │
+      ▼
 Measurements
 
-&#x20;      │
-
-&#x20;      ▼
+      │
+      ▼
 
 &#x20;Digital Twin
 
-&#x20;      │
-
+      │
+      ▼
 &#x20;Predicted States
 
-&#x20;      │
+      │
+      ▼
 
-&#x20;      ▼
-
-&#x20;Optimization / Control
+Optimization / Control
 
 ```
 
@@ -568,19 +566,19 @@ Workflow:
 
 New Data
 
-&#x20;     ↓
+     ↓
 
 Re-identification
 
-&#x20;     ↓
+     ↓
 
 Updated Model
 
-&#x20;     ↓
+     ↓
 
 Updated Twin
 
-&#x20;     ↓
+     ↓
 
 Updated MPC
 
@@ -616,15 +614,15 @@ The framework explicitly addresses:
 
 Steam Flow Increase
 
-&#x20;     ↓
+     ↓
 
 Pressure Reduction
 
-&#x20;     ↓
+     ↓
 
 Bubble Expansion
 
-&#x20;     ↓
+     ↓
 
 Apparent Level Rise
 
@@ -640,11 +638,11 @@ and
 
 Feedwater Increase
 
-&#x20;     ↓
+     ↓
 
 Bubble Collapse
 
-&#x20;     ↓
+     ↓
 
 Apparent Level Drop
 
@@ -900,11 +898,11 @@ Validation levels include:
 
 Real Inputs
 
-&#x20;     ↓
+     ↓
 
 Digital Twin
 
-&#x20;     ↓
+     ↓
 
 Predicted Outputs
 
