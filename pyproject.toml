@@ -1,0 +1,15 @@
+[project]
+name = "steamgen-ai"
+version = "0.1.0"
+description = "Digital Twin and Advanced Control Framework for Nuclear Steam Generators"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

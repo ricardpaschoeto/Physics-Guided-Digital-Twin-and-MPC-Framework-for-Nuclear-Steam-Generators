@@ -1,0 +1,16 @@
+# Formatting
+black==24.10.0
+isort==5.13.2
+
+# Lint
+ruff==0.8.4
+
+# Typing
+mypy==1.13.0
+
+# Git Hooks
+pre-commit==4.0.1
+
+# Testing
+pytest==8.3.4
+pytest-cov==6.0.0
