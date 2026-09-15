@@ -371,11 +371,11 @@ Measurements
       │
       ▼
 
-&#x20;Digital Twin
+Digital Twin
 
       │
       ▼
-&#x20;Predicted States
+Predicted States
 
       │
       ▼
@@ -1170,7 +1170,7 @@ The project follows:
 
 
 
-\## Phase 3
+## Phase 3
 
 
 
