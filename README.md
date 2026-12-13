@@ -46,9 +46,24 @@ The primary goal is to create a reusable research-grade framework capable of lea
 
 
 
+
+## What this project demonstrates
+
+SteamGen-AI is a working example of a **data-driven project for a sensor-rich, safety-critical industrial system**. It shows how plant data, physics, system identification, state estimation, and advanced control can be combined into one engineering workflow:
+
+- Learning dynamic models from operational data with SINDy, Koopman, and N4SID
+- Estimating unmeasured states with Kalman, Extended Kalman, and Unscented Kalman filters
+- Designing and validating PID, LQR, MPC, and adaptive MPC strategies
+- Diagnosing faults such as sensor bias, steam leaks, stuck valves, and feedwater pump failures
+- Validating models through historical replay, multi-step prediction, and controller benchmarks
+
+**Relevant for:** industrial operations that need predictive maintenance, anomaly detection, digital twins, or advanced control, with validation and safety treated as first-class requirements.
+
+**Status:** research and engineering framework under active development. See the disclaimer at the end of this README before any safety-critical use.
+
+**Author:** Ricardo Luiz Moreira Paschoeto, Electronic and Computer Engineer working on data-driven AI/ML projects for industry. [Connect on LinkedIn](https://www.linkedin.com/in/ricardo-paschoeto-719a9824/)
+
 ---
-
-
 
 # Motivation
 
